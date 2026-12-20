@@ -1,0 +1,19 @@
+name: WEItems
+version: '1.0.0'
+main: com.weitems.WEItems
+api-version: '1.21'
+depend: [WorldEdit]
+description: Itens que fazem as funções do WorldEdit, sem digitar comandos.
+commands:
+  weitems:
+    description: Entrega os itens de ferramenta do WorldEdit
+    usage: /weitems [wand|brush|set|replace|copy|paste|undo|redo|all]
+    aliases: [weitem, wei]
+    permission: weitems.give
+permissions:
+  weitems.give:
+    description: Pegar os itens com /weitems
+    default: op
+  weitems.use:
+    description: Usar os itens
+    default: op
